@@ -1,0 +1,2 @@
+I am preparing for Google Summer of Code 2027.
+This is my first Git practice project.
